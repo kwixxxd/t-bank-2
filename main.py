@@ -324,7 +324,7 @@ def action_add(lib: Library) -> None:
     title  = prompt("Название")
     author = prompt("Автор")
     genre  = prompt("Жанр")
-    year   = prompt_int("Год издания", min_val=0, max_val=2100, default=2024)
+    year   = prompt_int("Год издания", min_val=0, max_val=2100, default=2026)
     desc   = prompt("Краткое описание (необязательно)", required=False)
     book   = lib.add(Book(title=title, author=author, genre=genre,
                           year=year, description=desc))
